@@ -29,6 +29,7 @@
 - The refund transaction should be correctly reflected in the Sales module.
 - The $1 tip should be handled separately according to the system's refund rules.
 
+
 **Actual Result:**
 - 1 Espresso Coffee was successfully added back to stock after the partial refund.
 - Stock restoration worked as expected.
