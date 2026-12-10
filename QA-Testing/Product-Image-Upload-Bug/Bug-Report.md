@@ -96,3 +96,6 @@ Further investigation by the development team is required to identify the root c
 
 **Testing performed:** Manual Testing + API Testing (Postman)  
 **Environment:** Hosted Olgax POS application
+<img width="719" height="461" alt="{5E1C072A-2005-4C46-A3AA-76E947E185A3}" src="https://github.com/user-attachments/assets/3cc97953-f373-4351-bb00-92674f1bdb0e" />
+<img width="955" height="171" alt="{721487D6-BC2F-4130-B406-A0D5F4444D1D}" src="https://github.com/user-attachments/assets/9ae2dbbf-ef9a-4101-8f09-856783c24787" />
+
