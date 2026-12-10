@@ -1,0 +1,36 @@
+### Test Case: Verify Stock Restoration After Partial Refund
+
+**Test Data:**
+- Product: Espresso Coffee
+- Purchased Quantity: 2
+- Unit Price: $5
+- Product Subtotal: $10
+- Tip: $1
+- Total Sale Amount: $11
+- Refunded Quantity: 1
+- Refund Amount: $5 (excluding tip)
+
+**Steps to Reproduce:**
+
+1. Create a product named Espresso Coffee in the Products module.
+2. Navigate to the POS module and add 2 Espresso Coffees to the cart.
+3. Add a $1 tip and complete the sale.
+4. Navigate to the Sales module and locate the completed transaction.
+5. Process a partial refund for only 1 Espresso Coffee.
+6. Enable **"Restore Stock for Returned Items"** while processing the refund.
+7. Navigate back to the Products module.
+8. Verify the stock quantity of Espresso Coffee.
+
+**Expected Result:**
+- The partial refund should be processed successfully.
+- Only 1 Espresso Coffee should be added back to stock.
+- The remaining 1 Espresso Coffee should remain sold.
+- The stock quantity should increase by exactly 1.
+- The refund transaction should be correctly reflected in the Sales module.
+- The $1 tip should be handled separately according to the system's refund rules.
+
+**Actual Result:**
+- 1 Espresso Coffee was successfully added back to stock after the partial refund.
+- Stock restoration worked as expected.
+
+
