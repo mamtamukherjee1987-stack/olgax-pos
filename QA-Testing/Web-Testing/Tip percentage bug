@@ -1,1 +1,15 @@
+Description:
+When a cashier selects a tip percentage for an order (e.g. 10%) and subsequently adds another item to the cart, the previously selected tip percentage is not retained. The tip selection resets, requiring the cashier to select the tip percentage again manually.
 
+Steps to Reproduce:
+1.Add an item to the cart.
+2.Select a tip percentage (e.g. 10%).
+3.Add another item to the cart.
+4.Observe the tip selection.
+
+Actual Result:
+The previously selected tip percentage is reset when another item is added to the cart. The cashier must manually select the tip percentage again.
+
+Expected Result:
+
+The previously selected tip percentage should remain selected when adding items to the cart. The tip amount should automatically recalculate based on the updated cart subtotal.
